@@ -1,0 +1,79 @@
+.chart-wrapper {
+  margin-top: 1rem;
+}
+
+.chart {
+  position: relative;
+  height: 220px;
+  border-radius: 0.75rem;
+  border: 1px solid #1f2937;
+  background: linear-gradient(to bottom, #020617, #020617);
+  overflow: hidden;
+}
+
+.chart-point {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  transform: translate(-50%, -50%);
+}
+
+.chart-point.historical {
+  background: #60a5fa;
+}
+
+.chart-point.forecast {
+  background: #22c55e;
+}
+
+.chart-legend {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+}
+
+.historical-dot {
+  background: #60a5fa;
+}
+
+.forecast-dot {
+  background: #22c55e;
+}
+
+.forecast-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.forecast-table th,
+.forecast-table td {
+  border: 1px solid #1f2937;
+  padding: 0.45rem 0.6rem;
+}
+
+.forecast-table th {
+  background: #020617;
+  text-align: left;
+}
+
+.metrics {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+}
